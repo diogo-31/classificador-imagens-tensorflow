@@ -2,6 +2,10 @@
 
 Aplicacao web de classificacao de imagens usando TensorFlow.js e um modelo exportado pelo Teachable Machine.
 
+## Treinamento e tecnologia
+
+O treinamento do modelo foi realizado no [Teachable Machine](https://teachablemachine.withgoogle.com/train), usando a camera para capturar exemplos dos objetos e treinar suas classes. O modelo exportado e carregado no HTML com TensorFlow.js para usar a camera e classificar as imagens em tempo real.
+
 ## Executar localmente
 
 Abra a pasta do projeto em um servidor local. A camera requer uma origem segura, como `localhost` ou HTTPS; abrir `index.html` diretamente pode impedir o acesso a ela.
